@@ -1,0 +1,14 @@
+{
+	"name": "reservation-plugin",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build && npm run copy-block-json",
+		"copy-block-json": "mkdir -p build/calendar && cp build/blocks/calendar/block.json build/calendar/",
+		"start": "wp-scripts start",
+		"test": "wp-scripts test-unit-js"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}

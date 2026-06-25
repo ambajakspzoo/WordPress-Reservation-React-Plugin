@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "reservation/calendar",
+	"version": "1.0.0",
+	"title": "Reservation Calendar",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Let visitors book a reservation by date and time.",
+	"keywords": [ "reservation", "booking", "calendar", "appointment" ],
+	"textdomain": "reservation",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Make a Reservation"
+		},
+		"intro": {
+			"type": "string",
+			"default": "Pick a date and time that works for you."
+		},
+		"itemId": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style-index.css"
+}

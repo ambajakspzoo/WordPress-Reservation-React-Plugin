@@ -1,0 +1,21 @@
+{
+	"name": "brew-bean/reservation",
+	"description": "Reservation WordPress plugin",
+	"type": "wordpress-plugin",
+	"require-dev": {
+		"doctrine/instantiator": "^2.0 <2.1",
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^2.0"
+	},
+	"scripts": {
+		"test": "phpunit"
+	},
+	"config": {
+		"platform": {
+			"php": "8.3.0"
+		},
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

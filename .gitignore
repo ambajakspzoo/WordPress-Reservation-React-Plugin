@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build output
+/build/
+
+# PHPUnit
+.phpunit.result.cache
+/coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
